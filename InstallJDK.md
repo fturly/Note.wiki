@@ -15,4 +15,10 @@ export PATH=$JAVA_HOME/bin:$JAVA_HOME/jre/bin:$PATH
 export CLASSPATH=$CLASSPATH:.:$JAVA_HOME/lib:$JAVA_HOME/jre/lib
 ```
 ####设置为系统默认JDK
+```
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jdk/jdk1.8.0_60/bin/java 300
+sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jdk/jdk1.8.0_60/bin/javac 300
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+```
 ###Windows
