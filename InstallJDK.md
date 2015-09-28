@@ -1,6 +1,6 @@
 ###Ubuntu
 ####下载JDK
-1. qwhqee
+1. qwhqee  
     1.asd
     2.asds
 2. qwhqweh
