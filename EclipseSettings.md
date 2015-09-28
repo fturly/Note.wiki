@@ -28,4 +28,4 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 （3）Links目录也可以有多个link文件 ，每个link文件中的path参数都将生效；一个link文件中可以有多个path参数。  
 （4）插件可以使用相对路径。如果插件目录建立在Eclipse安装目录下，path参数后的路径可以简写为“path=myplugins/插件解压文件夹” 。  
 ####Maven设置
-在Window &rarr; Preferences &rarr; Maven &rarr; 选中Download Artifact Sources和Download Artifact JavaDoc 
+在Window &rarr; Preferences &rarr; Maven &rarr; 选中"Download Artifact Sources"和"Download Artifact JavaDoc" 
