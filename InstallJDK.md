@@ -21,4 +21,6 @@ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jdk/jdk1.8.0_60
 sudo update-alternatives --config java
 sudo update-alternatives --config javac
 ```
+####检测是否成功
+`java -version`
 ###Windows
