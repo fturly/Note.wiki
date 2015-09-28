@@ -1,6 +1,7 @@
 ###Ubuntu
 ####下载JDK
 > qwhqee
+
 > qwhqweh
 
 ####设置Java环境变量
