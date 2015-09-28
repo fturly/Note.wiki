@@ -1,5 +1,5 @@
 ####修改字符编码
-Window&rarr;
+Window &rarr; Preferences &rarr; General &rarr; Workspace &rarr; 修改Text file encoding
 ####关闭拼写检查
 ####关闭代码自动校验
 ####将JRE中的javadoc指向本地文件
