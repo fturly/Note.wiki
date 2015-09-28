@@ -14,5 +14,8 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 在Window &rarr; Preferences &rarr; Java &rarr; Code Style &rarr; Formatter 点击edit>line wraping将"Maximum line width"由80改为400  
 在Window &rarr; Preferences &rarr; Java &rarr; Code Style &rarr; Formatter 点击edit>Comments取消勾选"Enable Javadoc comment formatting"
 ####代码提示和自动补全
+在Window &rarr; Preferences &rarr; Java &rarr; Editor &rarr; Content Assist 在"Auto activation triggers for Java"的"."后面添加“abcd...”  
+点击“=”，空格和“；”自动上屏的问题：  
+更换eclipse插件：org.eclipse.jface.text的jar包
 ####Link方式安装Eclipse插件
 ####Maven设置
