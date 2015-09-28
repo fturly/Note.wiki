@@ -4,6 +4,7 @@ Window &rarr; Preferences &rarr; General &rarr; Content Types 修改相应类型
 ####关闭拼写检查
 Window &rarr; Preferences &rarr; General &rarr; Editors &rarr; Text Editors &rarr; Spelling 不勾选“Enbale spell checking”
 ####关闭代码自动校验
+Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 ####将JRE中的javadoc指向本地文件
 ####快捷键设置
 ####关闭拼写检查
