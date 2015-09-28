@@ -6,7 +6,13 @@
 mkdir /usr/lib/jdk
 tar -xzvf jdk-8u60-linux-x64.tar.gz -C /usr/lib/jdk/
 ```
-
 ####设置Java环境变量
+`sudo gedit /etc/profile`,在文件的最后面增加：
+```
+export JAVA_HOME=/usr/lib/jdk/jdk1.8.0_60
+export JRE_HOME=/usr/lib/jdk/jdk1.8.0_60/jre
+export PATH=$JAVA_HOME/bin:$JAVA_HOME/jre/bin:$PATH
+export CLASSPATH=$CLASSPATH:.:$JAVA_HOME/lib:$JAVA_HOME/jre/lib
+```
 ####设置为系统默认JDK
 ###Windows
