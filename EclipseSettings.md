@@ -1,5 +1,6 @@
 ####修改字符编码
-Window &rarr; Preferences &rarr; General &rarr; Workspace &rarr; 修改Text file encoding
+Window &rarr; Preferences &rarr; General &rarr; Workspace 修改Text file encoding
+Window &rarr; Preferences &rarr; General &rarr; Content Types 修改相应类型文件的默认编码方式
 ####关闭拼写检查
 ####关闭代码自动校验
 ####将JRE中的javadoc指向本地文件
