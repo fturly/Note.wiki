@@ -1,1 +1,1 @@
-Welcome to the Note wiki!
+> [Java开发环境搭建](JavaDevelopmentEnvironmentBuild)
