@@ -32,11 +32,12 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 ####Eclipse的JS验证报错问题
 右键项目 -> properties -> Builders 去掉JavaScript Validator 前面的勾  
 或者  
-修改项目目录下的.project文件：
-删除：
-`<buildCommand>`
-    `<name>org.eclipse.wst.jsdt.core.javascriptValidator</name>`
-    `<arguments></arguments>`
-`</buildCommand>`
+修改项目目录下的.project文件，删除：
+```
+<buildCommand>
+    <name>org.eclipse.wst.jsdt.core.javascriptValidator</name>
+    <arguments></arguments>
+</buildCommand>
 和
-`<nature>org.eclipse.wst.jsdt.core.jsNature</nature>`
+<nature>org.eclipse.wst.jsdt.core.jsNature</nature>
+```
