@@ -29,3 +29,14 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 （4）插件可以使用相对路径。如果插件目录建立在Eclipse安装目录下，path参数后的路径可以简写为“path=myplugins/插件解压文件夹” 。  
 ####Maven设置
 在Window &rarr; Preferences &rarr; Maven &rarr; 选中"Download Artifact Sources"和"Download Artifact JavaDoc" 
+####Eclipse的JS验证报错问题
+右键项目 -> properties -> Builders 去掉JavaScript Validator 前面的勾  
+或者  
+修改项目目录下的.project文件：
+删除：
+`<buildCommand>`
+    `<name>org.eclipse.wst.jsdt.core.javascriptValidator</name>`
+    `<arguments></arguments>`
+`</buildCommand>`
+和
+`<nature>org.eclipse.wst.jsdt.core.jsNature</nature>`
