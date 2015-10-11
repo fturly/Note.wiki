@@ -11,7 +11,7 @@ tar -xzvf jdk-8u60-linux-x64.tar.gz -C /usr/lib/jdk/
 ```
 export JAVA_HOME=/usr/lib/jdk/jdk1.8.0_60
 export JRE_HOME=/usr/lib/jdk/jdk1.8.0_60/jre
-export PATH=$JAVA_HOME/bin:$JAVA_HOME/jre/bin:$PATH
+#export PATH=$JAVA_HOME/bin:$JAVA_HOME/jre/bin:$PATH （与下面的切换冲突，不加）
 export CLASSPATH=$CLASSPATH:.:$JAVA_HOME/lib:$JAVA_HOME/jre/lib
 ```
 ####设置为系统默认JDK
