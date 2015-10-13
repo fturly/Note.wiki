@@ -4,13 +4,13 @@
 项目目录：  
 project  
 --WebRoot\  
-  --META-INF\  
-  --WEB-INF\  
-    --classes\  
-      --cn\  
-      --test\  
-        --TestAbc.class  
-    --lib\  
+----META-INF\  
+----WEB-INF\  
+------classes\  
+--------cn\  
+--------test\  
+----------TestAbc.class  
+------lib\  
 
 在classes下运行test包中的TestAbc.class:
 ```
