@@ -14,7 +14,9 @@ export MAVEN_HOME=/home/hgd/Maven/apache-maven-3.3.3
 export PATH=$MAVEN_HOME/bin:$PATH
 ```
 4.生效，验证
-```source /etc/profile```
+```
+source /etc/profile
+```
 
 ###Maven安装第三方JAR
 例如安装google的kaptcha：  
@@ -27,7 +29,9 @@ export PATH=$MAVEN_HOME/bin:$PATH
 </dependency>
 ```
 2.下载jar包，放在某个目录下，例如：
-```/home/hgd/tmp/kaptcha-2.3.2.jar```
+```
+/home/hgd/tmp/kaptcha-2.3.2.jar
+```
 3.安装:
 ``` 
 mvn install:install-file -Dfile=/home/hgd/tmp/kaptcha-2.3.2.jar -DgroupId=com.google.code.kaptcha -DartifactId=kaptcha -Dversion=2.3.2 -Dpackaging=jar
