@@ -23,7 +23,7 @@ source /etc/profile
 1.pom.xml中配置如下：
 ```
 <dependency>
-	<groupId>com.google.code.kaptcha</groupId>
+	<groupId>com.google.code</groupId>
 	<artifactId>kaptcha</artifactId>
 	<version>2.3.2</version>
 </dependency>
@@ -32,7 +32,7 @@ source /etc/profile
 ```
 /home/hgd/tmp/kaptcha-2.3.2.jar
 ```
-3.安装:
+3.安装(要与pom.xml中配置的一致):
 ``` 
-mvn install:install-file -Dfile=/home/hgd/tmp/kaptcha-2.3.2.jar -DgroupId=com.google.code.kaptcha -DartifactId=kaptcha -Dversion=2.3.2 -Dpackaging=jar
+mvn install:install-file -Dfile=/home/hgd/tmp/kaptcha-2.3.2.jar -DgroupId=com.google.code -DartifactId=kaptcha -Dversion=2.3.2 -Dpackaging=jar
 ```
