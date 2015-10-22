@@ -17,7 +17,6 @@ encodeURI() 函数可把字符串作为 URI 进行编码。
 encodeURI(URIstring)
 +  参数  描述    
 URIstring  必需。一个字符串，含有 URI 或其他要编码的文本。 
-
 +  返回值   
 URIstring 的副本，其中的某些字符将被十六进制的转义序列进行替换。
 +  说明   
