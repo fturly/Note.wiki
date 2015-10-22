@@ -11,7 +11,22 @@
 +  以上几个属性在document.cookie的设置方法
   <div>
     <pre>
-    abc
+function setCookie(sName, sValue, oExpires, sPath, sDomain, bSecure) {
+	var sCookie = sName + "=" + encodeURIComponent(sValue);
+	if (oExpires) {
+		sCookie += "; expires=" + oExpires.toGMTString();
+	}
+	if (sPath) {
+		sCookie += "; path=" + sPath;
+	}
+	if (sDomain) {
+		sCookie += "; domain=" + sDomain;
+	}
+	if (bSecure) {
+		sCookie += "; secure";
+	}
+	document.cookie = sCookie;
+}
     </pre>
   </div>
 +  secure:只会在https下被传输;设置方法是直接添加该关键字
