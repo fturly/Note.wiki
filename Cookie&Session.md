@@ -1,5 +1,15 @@
 ###未整理
-####session与cookie
+####Cookie
+属性：  
++  ***=***：cookie的名字和值
++  domain=***e：cookie的域，
++  path：cookie的路径
++  max-age：存在时间（原expires属性）
+  1.  不设置（默认为-1）：默认是会话级别，浏览器关闭后cookie失效；
+  2.  设置正数：在该正数秒后失效，无论浏览器关闭与否；
+  3.  设置为0：删除该cookie。
++  secure:只会在https下被传输
+####session
 +  session与cookie都是用来临时存储部分用户的信息的；
 +  cookie存储在浏览器中；
 +  session存储在服务器上；
