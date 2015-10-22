@@ -15,3 +15,4 @@
   4.  在服务器端，可以使用response.encodeURL(...)或response.encodeRedirectURL(..)来将jsessionid放在url中；
   5.  如果要手动在URL上附加jsessionid，注意：
 **jsessionid跟一般的url参数传递方式是不同的，不是作为参数跟在"？"后面，而是紧跟在url后面用"；"来分隔。**
++  Session劫持攻击
