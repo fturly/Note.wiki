@@ -12,8 +12,8 @@
   <div>
     <pre>
     abc
-    <pre>
-  <div>
+    </pre>
+  </div>
 +  secure:只会在https下被传输;设置方法是直接添加该关键字
 +  http-only：设置了该属性后，通过js获取不到。
 +  web服务器在cookie中设置的“JSESSIONID”，在document.cookie中获取不到，这是因为设置了Http-Only的属性。
