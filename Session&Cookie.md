@@ -1,5 +1,6 @@
 ###未整理
-+  jessionid通过这样的方式来从客户端传递到服务器端,从而来标识session。
++  
+jessionid通过这样的方式来从客户端传递到服务器端,从而来标识session。
 注意一点，jsessionid跟一般的url参数传递方式是不同的，不是作为参数跟在"？"后面，而是紧跟在url后面用"；"来分隔。
 这样在用户禁用cookie的时候我们也可以传递jsessionid来使用session了，
 只不过需要每次都把jseesionid作为参数跟在url后面传递。
