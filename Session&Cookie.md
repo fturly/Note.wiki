@@ -8,10 +8,7 @@
   1.  浏览器没有禁止cookie，则存放于cookie中；
   2.  浏览器禁止cookie，可以将session的id放在请求的URL中。
 +  JSESSIONID  
-  1.  Tomcat默认将session的ID值，以“JSESSIONID”的名字存放于Cookie中，可以改变配置：  
-```
-<Context path="" docBase="" reloadable="false" sessionCookiePath="/" sessionCookieName="自定义"/>
-```
+  1.  Tomcat默认将session的ID值，以“JSESSIONID”的名字存放于Cookie中，可以改变配置：  ```<Context path="" docBase="" reloadable="false" sessionCookiePath="/" sessionCookieName="自定义"/>```
   2.  若Cookie被禁用，
 jessionid通过这样的方式来从客户端传递到服务器端,从而来标识session。
 注意一点，jsessionid跟一般的url参数传递方式是不同的，不是作为参数跟在"？"后面，而是紧跟在url后面用"；"来分隔。
