@@ -9,24 +9,11 @@
   2.  设置正数：在该正数秒后失效，无论浏览器关闭与否；
   3.  设置为0：删除该cookie。
 +  以上几个属性在document.cookie的设置方法
-  ```
-  function setCookie(sName, sValue, oExpires, sPath, sDomain, bSecure) {
-	var sCookie = sName + "=" + encodeURIComponent(sValue);
-	if (oExpires) {
-		sCookie += "; expires=" + oExpires.toGMTString();
-	}
-	if (sPath) {
-		sCookie += "; path=" + sPath;
-	}
-	if (sDomain) {
-		sCookie += "; domain=" + sDomain;
-	}
-	if (bSecure) {
-		sCookie += "; secure";
-	}
-	document.cookie = sCookie;
-  }
-  ```
+  <div>
+    <pre>
+    abc
+    <pre>
+  <div>
 +  secure:只会在https下被传输;设置方法是直接添加该关键字
 +  http-only：设置了该属性后，通过js获取不到。
 +  web服务器在cookie中设置的“JSESSIONID”，在document.cookie中获取不到，这是因为设置了Http-Only的属性。
