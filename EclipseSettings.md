@@ -16,7 +16,7 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 Inline Element:
 将a，input，label，li，select 去掉（remove） 
 在Window &rarr; Preferences &rarr; XML &rarr; XML Files &rarr; Editor 将Line Width改为200  
-（2）对于可以手动换行的文件（js，java）
+（2）对于可以手动换行的文件（js，java）  
 在Window &rarr; Preferences &rarr; JavaScript &rarr; Code Style &rarr; Formatter 点击edit>line wraping将"Maximum line width"由80改为400  
 在Window &rarr; Preferences &rarr; Java &rarr; Code Style &rarr; Formatter 点击edit>line wraping将"Maximum line width"由80改为400  
 在Window &rarr; Preferences &rarr; Java &rarr; Code Style &rarr; Formatter 点击edit>Comments取消勾选"Enable Javadoc comment formatting"
