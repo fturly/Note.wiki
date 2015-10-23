@@ -22,3 +22,7 @@
 +  ServletActionContext
   +  首先, ServletActionContext 是 ActionContext 的一个子类。ServletActionContext 从名字上来看, 意味着它与 Servlet API 紧密耦合。
   +  ServletActionContext 的构造器是私有的, 主要是提供了一些静态的方法, 可以用来获取: ActionContext, ActionMapping, PageContext, HttpServletRequest, HttpServletResponse, ServletContext, ValueStack, HttpSession 对象的引用。
+
+####ApplicationContext,WebApplicationContext 
++  两者都是Spring的BeanFactory
++  后者是前者的子接口，只是多定义了一些字符串常量，多定义了一个方法：getServletContext()
