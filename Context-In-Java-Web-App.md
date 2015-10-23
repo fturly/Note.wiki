@@ -16,3 +16,9 @@
     <param-value>tigger</param-value>
   </context-param>
 ```
+
+####ActionContext （Struts2）
++  ActionContext 是当前 Action 执行时的上下文环境, ActionContext 中维护了一些与当前 Action 相关的对象的引用, 如: Parameters (参数), Session (会话), ValueStack (值栈), Locale (本地化信息) 等。
++  ServletActionContext
+  +  首先, ServletActionContext 是 ActionContext 的一个子类。ServletActionContext 从名字上来看, 意味着它与 Servlet API 紧密耦合。
+  +  ServletActionContext 的构造器是私有的, 主要是提供了一些静态的方法, 可以用来获取: ActionContext, ActionMapping, PageContext, HttpServletRequest, HttpServletResponse, ServletContext, ValueStack, HttpSession 对象的引用。
