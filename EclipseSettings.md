@@ -8,6 +8,7 @@ Window &rarr; Preferences &rarr; Validation 把build下的所有都取消勾选
 ####将JRE中的javadoc指向本地文件
 ####快捷键设置
 1.  undo：默认Ctrl+Z，Redo：默认shift+Alt+z,修改为Ctrl+Z
+
 ####代码格式化问题
 硬件条件：1440*900；Eclipse字体设置12；  
 行长度太小，会导致很多的断行；行长度太大，导致需要滚动来看清一行；  
