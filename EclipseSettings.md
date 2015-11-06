@@ -50,3 +50,6 @@ Inline Element:
 和
 <nature>org.eclipse.wst.jsdt.core.jsNature</nature>
 ```
+
+####Eclipse自动提示功能挂掉的解决办法
+http://blog.csdn.net/xuqingfeng77/article/details/7847352  
