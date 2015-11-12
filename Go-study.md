@@ -6,3 +6,5 @@ LiteIDE shortcuts:
 https://github.com/visualfc/liteide/wiki/Keyboard-shortcuts  
 LiteIDE DOC:  
 https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/zh_CN/guide.md
+
+http://www.runoob.com/go/go-tutorial.html
