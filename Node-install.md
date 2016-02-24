@@ -1,9 +1,9 @@
 ####安装
 step 1 下载 解压
 
-step 2 在/usr/local/bin下
-a. 将解压目录/bin/node文件 复制到该目录下（不要建立软链接）
-b. 在该目录下建立npm软链接 指向解压目录下的bin目录下的npm
+step 2 在/usr/local/bin下 
+a. 将解压目录/bin/node文件 复制到该目录下（不要建立软链接）  
+b. 在该目录下建立npm软链接 指向解压目录下的bin目录下的npm  
 
 ####升级  
 step 1 安装n模块
