@@ -8,3 +8,5 @@
 [Gulp开发教程（翻译）](http://www.w3ctech.com/topic/134)
 
 [angularjs-browserify-gulp](http://omarfouad.com/)
+
+[谈谈AngularJS项目构建中的组织结构](http://www.open-open.com/lib/view/open1411951354359.html)
