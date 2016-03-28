@@ -26,6 +26,8 @@ Inline Element:
 在Window &rarr; Preferences &rarr; Java &rarr; Editor &rarr; Content Assist 在"Auto activation triggers for Java"的"."后面添加“abcd...”  
 点击“=”，空格和“；”自动上屏的问题：  
 在eclipse\plugins\目录下，替换org.eclipse.jface.text_3.9.2.v20141003-1326.jar
+
+[eclipse 中设置 Java/JSP/JS/HTML/CSS 智能提示](http://www.cnblogs.com/MichaelLu/archive/2012/10/14/2723400.html)
 ####Link方式安装Eclipse插件
 （1）在Eclipse的安装目录下新建两个文件夹：一个用来存放插件，取名为myplugins；另一个用来存放link文件，取名为links。  
 （2）将下载的插件解压缩到myplugins目录下，解压路径为 Eclipse安装路径/myplugins/插件名。由于Eclipse会到指定的目录下查找eclipse/features目录和eclipse/plugins目录，以寻找合法的Eclipse插件，这就要求目标目录必须包含一个/eclipse目录 。如果解压的文件夹没有/eclipse目录，可以在解压目录下新建一个 /eclipse目录 ，然后把 plugins和features目录转移到刚建立的/eclipse目录中 。  
