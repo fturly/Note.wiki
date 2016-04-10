@@ -1,15 +1,15 @@
-####建立自己的VPN
+###建立自己的VPN
 
 工具：AWS的EC2实例，Shadowsocks
 
 过程：
 
-1. 在EC2实例上安装shadowsocks:
+#####在EC2实例上安装shadowsocks:
 ```
 apt-get install python-gevent python-pip
 pip install shadowsocks
 ```
-2. 编写配置文件
+#####编写配置文件
 
 服务器端：
 ```
@@ -23,7 +23,7 @@ vi /etc/shadowsocks.json
 }
 
 ```
-3. 启动
+#####启动
 
 `ssserver -c /etc/shadowsocks.json`
 
@@ -36,7 +36,7 @@ sudo vim /etc/rc.local
 在exit 0 前添加一行：
 /usr/local/bin/ssserver –c /etc/shadowsocks/config.json
 ```
-4. 客户端：
+#####客户端：
 
 LINUX：
 ```
