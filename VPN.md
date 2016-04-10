@@ -1,0 +1,1 @@
+[建立VPN](http://blog.banban.me/blog/2014/06/09/li-yong-awsmian-fei-zhang-hu-da-jian-vpn/)
